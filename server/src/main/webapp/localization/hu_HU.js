@@ -284,7 +284,7 @@ document.localization ['hu_HU'] = {
     'form.configuration.settings.download.updates.limited': '3 próbálkozás a mobilhálózaton',
     'form.configuration.settings.download.updates.wifi': 'Csak Wi-Fi-n',
     'form.configuration.settings.block.status.bar': 'Állapotsáv zárolása',
-    'form.configuration.settings.block.status.bar.hint': 'Ez a beállítás elavult, és jól működik Android 6 és régebbi rendszereken. Az állapotsor zárolásához az újabb Android-verziókon használja a kioszk módot (MDM beállítások).',
+    'form.configuration.settings.block.status.bar.hint': 'Letiltja az értesítések és a gyorsbeállítások lehúzását Android 6 és újabb rendszereken. Eszköztulajdonos (device owner) mód szükséges. Az Android nem alkalmazza, ha PIN-kódos, mintás vagy jelszavas képernyőzár van beállítva.',
     'form.configuration.settings.mdm.kiosk.mode': 'Kioszk mód',
     'form.configuration.settings.mdm.app.main': 'MDM alkalmazás',
     'form.configuration.settings.mdm.component.event.receiver': 'Admin fogadó osztály',

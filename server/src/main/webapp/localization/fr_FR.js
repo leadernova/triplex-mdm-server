@@ -284,7 +284,7 @@ document.localization ['fr_FR'] = {
     'form.configuration.settings.download.updates.limited': '3 tentatives sur le réseau mobile',
     'form.configuration.settings.download.updates.wifi': 'Par WiFi uniquement',
     'form.configuration.settings.block.status.bar': 'Verrouillage de la barre d\'état',
-    'form.configuration.settings.block.status.bar.hint': 'Ce paramètre est obsolète et fonctionne sur Android 6 et versions antérieures. Pour verrouiller la barre d\'état sur les nouvelles versions d\'Android, utilisez le mode kiosque (paramètres MDM).',
+    'form.configuration.settings.block.status.bar.hint': 'Bloque le volet déroulant des notifications et des paramètres rapides sur Android 6 et versions ultérieures. Nécessite le propriétaire de l\'appareil (device owner). Android ne l\'applique pas si un verrouillage par code PIN, schéma ou mot de passe est défini.',
     'form.configuration.settings.mdm.kiosk.mode': 'Mode kiosk',
     'form.configuration.settings.mdm.app.main': 'Application MDM',
     'form.configuration.settings.mdm.component.event.receiver': 'Classe de récepteur administrateur',

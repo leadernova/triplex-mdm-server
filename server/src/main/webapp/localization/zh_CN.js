@@ -284,7 +284,7 @@ document.localization ['zh_CN'] = {
     'form.configuration.settings.download.updates.limited': '移动网络中尝试 3 次',
     'form.configuration.settings.download.updates.wifi': '仅通过 WiFi',
     'form.configuration.settings.block.status.bar':"状态栏锁定",
-    'form.configuration.settings.block.status.bar.hint': '此设置已弃用，适用于 Android 6 及更低版本。 要在较新的 Android 版本上锁定状态栏，请使用信息亭模式（MDM 设置）。',
+    'form.configuration.settings.block.status.bar.hint': '在 Android 6 及更高版本上禁止下拉通知栏和快速设置。需要设备所有者（device owner）权限。如果设置了 PIN 码、图案或密码锁屏，Android 不会应用此设置。',
     'form.configuration.settings.mdm.kiosk.mode':"单一应用程序模式",
     'form.configuration.settings.mdm.app.main':"MDM 应用程序",
     'form.configuration.settings.mdm.component.event.receiver':"管理员接收类",

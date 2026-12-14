@@ -284,7 +284,7 @@ document.localization ['zh_TW'] = {
     'form.configuration.settings.download.updates.limited': '在行動網路中嘗試 3 次',
     'form.configuration.settings.download.updates.wifi': '僅透過 WiFi',
     'form.configuration.settings.block.status.bar':"狀態欄鎖定",
-    'form.configuration.settings.block.status.bar.hint': '此設置已棄用，適用於 Android 6 及更低版本。 要在較新的 Android 版本上鎖定狀態欄，請使用信息亭模式（MDM 設置）。',
+    'form.configuration.settings.block.status.bar.hint': '在 Android 6 及更新版本上禁止下拉通知欄和快速設定。需要裝置擁有者（device owner）權限。如果設定了 PIN 碼、圖案或密碼螢幕鎖定，Android 不會套用此設定。',
     'form.configuration.settings.mdm.kiosk.mode':"單一應用程序模式",
     'form.configuration.settings.mdm.app.main':"MDM 應用程序",
     'form.configuration.settings.mdm.component.event.receiver':"管理員接收類",

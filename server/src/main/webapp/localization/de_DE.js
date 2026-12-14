@@ -284,7 +284,7 @@ document.localization ['de_DE'] = {
     'form.configuration.settings.download.updates.limited': '3 Versuche im Mobilfunknetz',
     'form.configuration.settings.download.updates.wifi': 'Nur über WLAN',
     'form.configuration.settings.block.status.bar': 'Statusleisten-Sperre',
-    'form.configuration.settings.block.status.bar.hint': 'Diese Einstellung ist veraltet und funktioniert auf Android 6 und niedriger. Um die Statusleiste bei neueren Android-Versionen zu sperren, verwenden Sie den Kiosk-Modus (MDM-Einstellungen).',
+    'form.configuration.settings.block.status.bar.hint': 'Sperrt das Herunterziehen der Benachrichtigungen und Schnelleinstellungen ab Android 6. Erfordert Device Owner. Android wendet dies nicht an, solange eine Bildschirmsperre mit PIN, Muster oder Passwort eingerichtet ist.',
     'form.configuration.settings.mdm.kiosk.mode': 'Kiosk-Modus',
     'form.configuration.settings.mdm.app.main': 'MDM-Anwendung',
     'form.configuration.settings.mdm.component.event.receiver': 'Admin-Empfängerklasse',

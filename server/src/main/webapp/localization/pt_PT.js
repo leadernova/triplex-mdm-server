@@ -283,7 +283,7 @@ document.localization ['pt_PT'] = {
     'form.configuration.settings.download.updates.limited': '3 tentativas na rede móvel',
     'form.configuration.settings.download.updates.wifi': 'Apenas por WiFi',
     'form.configuration.settings.block.status.bar': 'Bloqueio da barra de status',
-    'form.configuration.settings.block.status.bar.hint': 'Esta configuração está obsoleta e funciona no Android 6 e versões anteriores. Para bloquear a barra de status em versões mais recentes do Android, use o modo quiosque (configurações de MDM).',
+    'form.configuration.settings.block.status.bar.hint': 'Bloqueia o painel de notificações e definições rápidas no Android 6 e versões posteriores. Requer proprietário do dispositivo (device owner). O Android não o aplica enquanto estiver definido um bloqueio de ecrã com PIN, padrão ou palavra-passe.',
     'form.configuration.settings.mdm.kiosk.mode': 'Modo Kiosk',
     'form.configuration.settings.mdm.app.main': 'Aplicação MDM',
     'form.configuration.settings.mdm.component.event.receiver': 'Classe de receptor administrador',

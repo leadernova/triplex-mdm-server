@@ -284,7 +284,7 @@ document.localization ['ja_JP'] = {
     'form.configuration.settings.download.updates.limited': 'モバイル ネットワークで 3 回試行',
     'form.configuration.settings.download.updates.wifi': 'WiFi のみ',
     'form.configuration.settings.block.status.bar': 'ステータスバーのロック',
-    'form.configuration.settings.block.status.bar.hint': 'この設定は推奨されておらず、Android 6 以下で適切に機能します。 新しいバージョンの Android でステータス バーをロックするには、キオスク モード (MDM 設定) を使用します。',
+    'form.configuration.settings.block.status.bar.hint': 'Android 6 以降で、通知とクイック設定のプルダウンをブロックします。デバイスオーナー（device owner）が必要です。PIN、パターン、またはパスワードによる画面ロックが設定されている場合、Android はこの設定を適用しません。',
     'form.configuration.settings.mdm.kiosk.mode': 'キオスクモード',
     'form.configuration.settings.mdm.app.main': 'MDMアプリケーション',
     'form.configuration.settings.mdm.component.event.receiver': '管理レシーバークラス',
