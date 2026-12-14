@@ -284,7 +284,7 @@ document.localization ['en_US'] = {
     'form.configuration.settings.download.updates.limited': '3 attempts in the mobile network',
     'form.configuration.settings.download.updates.wifi': 'By WiFi only',
     'form.configuration.settings.block.status.bar': 'Status bar lock',
-    'form.configuration.settings.block.status.bar.hint': 'This setting is deprecated and works well on Android 6 and below. To lock the status bar on newer Android versions, use the kiosk mode (MDM settings).',
+    'form.configuration.settings.block.status.bar.hint': 'Blocks the notifications and quick settings pull-down on Android 6 and above. Requires a device owner. Android does not apply it while a PIN, pattern or password lock screen is set.',
     'form.configuration.settings.mdm.kiosk.mode': 'Kiosk mode',
     'form.configuration.settings.mdm.app.main': 'MDM application',
     'form.configuration.settings.mdm.component.event.receiver': 'Admin receiver class',

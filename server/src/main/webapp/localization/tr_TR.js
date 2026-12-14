@@ -284,7 +284,7 @@ document.localization ['tr_TR'] = {
 	'form.configuration.settings.download.updates.limited': 'Mobil ağda 3 deneme',
 	'form.configuration.settings.download.updates.wifi': 'Yazar Yalnızca WiFi',
 	'form.configuration.settings.block.status.bar': 'Durum çubuğu kilidi',
-	'form.configuration.settings.block.status.bar.hint': 'Bu ayar kullanım dışıdır ve Android 6 ve altı sürümlerde iyi çalışır. Daha yeni Android sürümlerinde durum çubuğunu kilitlemek için kiosk modunu (MDM ayarları) kullanın.',
+	'form.configuration.settings.block.status.bar.hint': 'Android 6 ve üzeri sürümlerde bildirimler ve hızlı ayarlar panelinin aşağı çekilmesini engeller. Cihaz sahibi (device owner) gerektirir. PIN, desen veya şifreli ekran kilidi ayarlıyken Android bu ayarı uygulamaz.',
 	'form.configuration.settings.mdm.kiosk.mode': 'Kiosk modu',
 	'form.configuration.settings.mdm.app.main': 'MDM uygulaması',
 	'form.configuration.settings.mdm.component.event.receiver': 'Yönetici alıcı sınıfı',

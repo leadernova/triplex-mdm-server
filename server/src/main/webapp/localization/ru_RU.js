@@ -284,7 +284,7 @@ document.localization[ 'ru_RU' ] = {
     'form.configuration.settings.download.updates.limited': '3 попытки в мобильной сети',
     'form.configuration.settings.download.updates.wifi': 'Только через WiFi',
     'form.configuration.settings.block.status.bar': 'Блокировка статус-бара',
-    'form.configuration.settings.block.status.bar.hint': 'Этот параметр устарел и работает только на Android 6 и ниже. Чтобы заблокировать строку состояния в новых версиях Android, используйте режим киоска (настройки MDM).',
+    'form.configuration.settings.block.status.bar.hint': 'Блокирует шторку уведомлений и быстрых настроек на Android 6 и выше. Требуется режим владельца устройства (device owner). Android не применяет эту настройку, если установлена блокировка экрана PIN-кодом, графическим ключом или паролем.',
     'form.configuration.settings.mdm.kiosk.mode': 'Режим киоска',
     'form.configuration.settings.mdm.app.main': 'MDM приложение',
     'form.configuration.settings.mdm.component.event.receiver': 'Класс - администратор',

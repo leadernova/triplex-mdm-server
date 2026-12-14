@@ -283,7 +283,7 @@ document.localization ['it_IT'] = {
 	'form.configuration.settings.download.updates.limited': '3 tentativi nella rete mobile',
 	'form.configuration.settings.download.updates.wifi': 'Solo tramite WiFi',
 	'form.configuration.settings.block.status.bar': 'Blocco barra di stato',
-	'form.configuration.settings.block.status.bar.hint': 'Questa impostazione è deprecata e funziona bene su Android 6 e versioni precedenti. Per bloccare la barra di stato sulle versioni Android più recenti, usa la modalità chiosco (impostazioni MDM).',
+	'form.configuration.settings.block.status.bar.hint': 'Blocca il menu a tendina delle notifiche e delle impostazioni rapide su Android 6 e versioni successive. Richiede il device owner. Android non lo applica se è impostato un blocco schermo con PIN, sequenza o password.',
 	'form.configuration.settings.mdm.kiosk.mode': 'Modalità chiosco',
 	'form.configuration.settings.mdm.app.main': 'Applicazione MDM',
 	'form.configuration.settings.mdm.component.event.receiver': 'Classe del ricevitore amministratore',

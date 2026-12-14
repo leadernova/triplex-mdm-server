@@ -284,7 +284,7 @@ document.localization ['ar_AE'] = {
     'form.configuration.settings.download.updates.limited': '3 محاولات في شبكة الهاتف المحمول',
     'form.configuration.settings.download.updates.wifi': 'عبر شبكة WiFi فقط',
     "form.configuration.settings.block.status.bar": 'قفل شريط الحالة',
-    'form.configuration.settings.block.status.bar.hint': 'هذا الإعداد مهمل ويعمل على Android 6 والإصدارات الأقدم. لقفل شريط الحالة في إصدارات Android الأحدث, استخدم وضع الكشك (إعدادات MDM).',
+    'form.configuration.settings.block.status.bar.hint': 'يمنع سحب لوحة الإشعارات والإعدادات السريعة على Android 6 والإصدارات الأحدث. يتطلب وضع مالك الجهاز (device owner). لا يطبّق Android هذا الإعداد عند تعيين قفل شاشة برمز PIN أو نمط أو كلمة مرور.',
     "form.configuration.settings.mdm.kiosk.mode": 'Kiosk وضعية',
     "form.configuration.settings.mdm.app.main": 'تطبيق MDM',
     'form.configuration.settings.mdm.component.event.receiver': 'فئة المتلقي المسؤول',

@@ -278,7 +278,7 @@ document.localization ['vi_VN'] = {
     'form.configuration.settings.download.updates.wifi': 'Chỉ qua Wi-Fi',
 
     'form.configuration.settings.block.status.bar': 'Khóa thanh trạng thái',
-    'form.configuration.settings.block.status.bar.hint': 'Thiết lập này đã lỗi thời và chỉ hoạt động tốt trên Android 6 trở xuống. Để khóa thanh trạng thái trên các phiên bản Android mới hơn, hãy dùng chế độ kiosk (cài đặt MDM).',
+    'form.configuration.settings.block.status.bar.hint': 'Chặn kéo xuống bảng thông báo và cài đặt nhanh trên Android 6 trở lên. Yêu cầu quyền chủ sở hữu thiết bị (device owner). Android không áp dụng khi đã đặt khóa màn hình bằng mã PIN, hình mở khóa hoặc mật khẩu.',
 
     'form.configuration.settings.mdm.kiosk.mode': 'Chế độ kiosk',
     'form.configuration.settings.mdm.app.main': 'Ứng dụng MDM',
