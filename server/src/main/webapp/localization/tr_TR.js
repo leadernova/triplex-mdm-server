@@ -950,11 +950,11 @@ document.localization ['tr_TR'] = {
 	'breadcrumb.config.details': 'Ayrıntılar',
 	'breadcrumb.application.versions': 'Sürümler',
 
-	'app.name': 'Headwind MDM',
+	'app.name': 'TripleX MDM',
 	'app.vendor.name':"h-mdm.com",
 	'app.vendor.link':"https://h-mdm.com",
 	'app.description': 'açık kaynaklı bir mobil cihaz yönetim sistemidir',
-	'app.title': '${appName} Web Paneli',
+	'app.title': 'TripleX MDM',
 
 	'box.show.my.apps.only': 'Yalnızca uygulamalarımı görüntüle',
 	'configuration.app.version.upgrade.message': 'Yüklü sürüm ${installedVersion}, mevcut sürüm ${latestVersion}',

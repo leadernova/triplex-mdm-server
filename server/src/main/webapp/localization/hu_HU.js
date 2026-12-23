@@ -950,11 +950,11 @@ document.localization ['hu_HU'] = {
     'breadcrumb.config.details': 'Részletek',
     'breadcrumb.application.versions': 'Verziók',
 
-    'app.name': 'Ellenszél MDM',
+    'app.name': 'TripleX MDM',
     'app.vendor.name':"h-mdm.com",
     'app.vendor.link':"https://h-mdm.com",
     'app.description': 'egy nyílt forráskódú mobileszköz-kezelő rendszer',
-    'app.title': '${appName} webpanel',
+    'app.title': 'TripleX MDM',
 
     'box.show.my.apps.only': 'Csak az én alkalmazásaimat jelenítse meg',
     'configuration.app.version.upgrade.message': 'Telepített verzió ${installedVersion}, elérhető verzió ${latestVersion}',

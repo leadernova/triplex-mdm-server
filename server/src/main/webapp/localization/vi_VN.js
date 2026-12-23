@@ -984,11 +984,11 @@ document.localization ['vi_VN'] = {
     'breadcrumb.config.details': 'Chi tiết',
     'breadcrumb.application.versions': 'Phiên bản',
 
-    'app.name': 'Headwind MDM',
+    'app.name': 'TripleX MDM',
     'app.vendor.name': "h-mdm.com",
     'app.vendor.link': "https://h-mdm.com",
     'app.description': 'là một hệ thống quản lý thiết bị di động mã nguồn mở',
-    'app.title': 'Bảng ${appName} Web',
+    'app.title': 'TripleX MDM',
 
     'box.show.my.apps.only': 'Chỉ hiển thị ứng dụng của tôi',
     'configuration.app.version.upgrade.message': 'Đã cài ${installedVersion}, có phiên bản ${latestVersion}',

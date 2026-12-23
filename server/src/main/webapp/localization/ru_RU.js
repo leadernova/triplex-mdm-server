@@ -951,11 +951,11 @@ document.localization[ 'ru_RU' ] = {
     'breadcrumb.config.details': 'Детали',
     'breadcrumb.application.versions': 'Версии',
 
-    'app.name': 'Headwind MDM',
+    'app.name': 'TripleX MDM',
     'app.vendor.name':"h-mdm.com",
     'app.vendor.link':"https://h-mdm.com",
     'app.description': '- система управления мобильными устройствами с открытым кодом',
-    'app.title': '${appName} - панель управления',
+    'app.title': 'TripleX MDM',
 
     'box.show.my.apps.only': 'Показать только мои приложения',
     'configuration.app.version.upgrade.message': 'Установлена версия ${installedVersion}, доступна версия ${latestVersion}',

@@ -1,0 +1,511 @@
+/* TripleX MDM presentation overrides for the Headwind web panel. */
+@font-face {
+  font-family: Figtree;
+  src: url("../triplex/figtree.woff2") format("woff2");
+  font-weight: 300 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Archivo;
+  src: url("../triplex/archivo.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62.5% 125%;
+  font-display: swap;
+}
+:root {
+  --tx-bg: #f2f4fa;
+  --tx-ink: #14163a;
+  --tx-muted: #555a80;
+  --tx-line: #dde2ee;
+  --tx-navy: #14164a;
+  --tx-blue: #2b55c4;
+  --tx-active: linear-gradient(90deg, #2f6fe0, #2b55c4);
+  --tx-shadow: 0 1px 2px rgb(20 22 58 / 5%), 0 6px 24px rgb(20 22 58 / 6%);
+  --tx-rail: 250px;
+  --tx-gap: 24px;
+}
+body {
+  font:
+    14px/1.45 Figtree,
+    system-ui,
+    sans-serif;
+  background: var(--tx-bg);
+  color: var(--tx-ink);
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: Archivo, system-ui, sans-serif;
+  font-weight: 800;
+  font-stretch: 90%;
+}
+a,
+.action-link {
+  color: var(--tx-blue);
+}
+:focus-visible {
+  outline: 3px solid #35c3b3;
+  outline-offset: 2px;
+}
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--tx-blue);
+}
+.form-control {
+  border: 1px solid #cbd2e4;
+  border-radius: 9px;
+  box-shadow: none;
+  color: var(--tx-ink);
+}
+.form-control:focus {
+  border-color: #2f6fe0;
+  box-shadow: 0 0 0 3px #2f6fe01f;
+}
+.btn {
+  border-radius: 9px;
+  font-weight: 600;
+}
+.btn-default {
+  background: #fff;
+  border-color: #cbd2e4;
+  color: #2b2a80;
+}
+.btn-default:hover {
+  background: #eef1f8;
+  color: #14164a;
+}
+.btn-primary,
+.login .btn[type="submit"],
+.tx-console .form-group button[ng-click^="edit"][ng-click*="{"] {
+  background: var(--tx-active);
+  color: white;
+  border-color: transparent;
+}
+.btn-primary:hover,
+.login .btn[type="submit"]:hover {
+  background: var(--tx-blue);
+}
+.dropdown-menu,
+.modal-content,
+.panel {
+  border-radius: 14px;
+  border: 1px solid var(--tx-line);
+  box-shadow: var(--tx-shadow);
+}
+.dropdown-menu {
+  padding: 6px;
+}
+.dropdown-menu > li > a {
+  border-radius: 7px;
+  padding: 8px 12px;
+}
+.modal-header,
+.modal-footer {
+  border-color: var(--tx-line);
+}
+.table > thead > tr > th {
+  background: #eef1f8;
+  color: var(--tx-muted);
+  font-size: 13px;
+  border: 0;
+  padding: 12px 9px;
+  vertical-align: middle;
+}
+.table > tbody > tr > td {
+  border-color: var(--tx-line);
+  vertical-align: middle;
+}
+.table > tbody > tr:hover {
+  background: #f6f8fc;
+}
+.table > thead > tr > th:first-child {
+  border-radius: 9px 0 0 9px;
+}
+.table > thead > tr > th:last-child {
+  border-radius: 0 9px 9px 0;
+}
+.pagination > .active > a {
+  background: var(--tx-blue);
+  border-color: var(--tx-blue);
+}
+/* Keep the existing Bootstrap dropdowns and UI Bootstrap tabset. */
+nav.header {
+  background: #fff;
+  border-bottom: 1px solid var(--tx-line);
+  display: flex;
+  align-items: center;
+  padding: 0 var(--tx-gap);
+  height: 60px;
+  gap: 12px;
+}
+nav.header::before,
+nav.header::after {
+  display: none;
+}
+nav.header .logo-text,
+nav.header .navbar-right {
+  margin: 0;
+  padding: 0;
+}
+nav.header .logo-text a,
+nav.header .logo-text a:active {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  white-space: nowrap;
+  font:
+    800 19px Archivo,
+    sans-serif;
+  color: var(--tx-ink) !important;
+}
+.header .logo-text img {
+  width: 28px;
+  height: 30px;
+  object-fit: contain;
+}
+nav.header .navbar-right {
+  margin-left: auto !important;
+  display: flex;
+  min-width: 0;
+  align-items: center;
+}
+nav.header .navbar-right > li > a {
+  padding: 9px !important;
+  display: block;
+}
+nav.header .navbar-right a,
+nav.header .open a,
+nav.header .open .dropdown-menu {
+  color: var(--tx-ink) !important;
+  background: white !important;
+}
+nav.header .open .dropdown-menu {
+  position: absolute;
+  right: 0;
+  left: auto;
+  top: 100%;
+  border: 1px solid var(--tx-line);
+  box-shadow: var(--tx-shadow);
+}
+nav.header .open .dropdown-menu a:hover {
+  background: var(--tx-bg) !important;
+}
+nav.header #headerExpiryWarning {
+  color: #b3312e !important;
+}
+nav.header .username-label {
+  color: var(--tx-blue);
+  overflow-wrap: anywhere;
+}
+nav.header .username-caret {
+  color: var(--tx-blue);
+}
+.tx-console.fullscreen {
+  margin: 0;
+  padding: calc(60px + var(--tx-gap)) var(--tx-gap) var(--tx-gap);
+  height: auto;
+  min-height: calc(100vh - 146px);
+}
+.tx-console > .tabset > .nav-tabs {
+  background: var(--tx-navy);
+  border: 0;
+  padding: 22px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.tx-console > .tabset > .nav-tabs::before {
+  content: "";
+  display: block;
+  background: white url("../triplex/logo.png") center / contain no-repeat;
+  border-radius: 14px;
+  height: 116px;
+  flex: none;
+  margin-bottom: 16px;
+}
+.tx-console > .tabset > .nav-tabs > li {
+  float: none;
+  margin: 0;
+}
+.tx-console > .tabset > .nav-tabs > li > a {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border: 0;
+  color: #c9ccf2;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 11px 12px;
+  cursor: pointer;
+  margin: 0;
+}
+.tx-console > .tabset > .nav-tabs > li > a:hover,
+.tx-console > .tabset > .nav-tabs > .open > a {
+  background: #1d2060;
+  color: white;
+}
+.tx-console > .tabset > .nav-tabs > li.active > a {
+  background: var(--tx-active);
+  color: white;
+}
+.tx-console > .tabset > .nav-tabs > li > a::before {
+  font: 16px "Glyphicons Halflings";
+  content: "\e012";
+}
+.tx-console > .tabset > .nav-tabs > li[active="act.DEVICES"] > a::before {
+  content: "\e145";
+}
+.tx-console > .tabset > .nav-tabs > li[active="act.APPS"] > a::before {
+  content: "\e011";
+}
+.tx-console > .tabset > .nav-tabs > li[active="act.CONFS"] > a::before {
+  content: "\e136";
+}
+.tx-console > .tabset > .nav-tabs > li[active="act.FILES"] > a::before {
+  content: "\e118";
+}
+.tx-console > .tabset > .nav-tabs > li.dropdown > a::before {
+  content: "\e019";
+}
+.tx-console > .tabset > .nav-tabs > li.dropdown:last-child > a::before {
+  content: "\e136";
+}
+.tx-console > .tabset > .nav-tabs .caret {
+  margin-left: auto;
+}
+.tx-console > .tabset > .tab-content,
+.content-wrapper.width-1000,
+.profile form {
+  background: white;
+  border: 1px solid var(--tx-line);
+  border-radius: 14px;
+  padding: var(--tx-gap);
+  box-shadow: var(--tx-shadow);
+  display: flow-root;
+}
+.tx-console > .tabset > .tab-content {
+  overflow-x: auto;
+}
+.tx-console > .tabset > .tab-content .dropdown-menu {
+  max-height: 46vh;
+  overflow: auto;
+}
+.tx-console > .tabset > .tab-content:has(.dropdown.open) {
+  padding-bottom: min(48vh, 380px);
+}
+.content-wrapper.width-1000,
+.profile form {
+  height: auto;
+  margin: 84px auto 24px;
+}
+.tx-title {
+  margin: 0 0 24px;
+  text-align: left;
+  padding: 30px;
+  color: white;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 900;
+  font-stretch: 82%;
+  background:
+    linear-gradient(
+      90deg,
+      #0c1046f5,
+      #101a68d9 32%,
+      #142c9640 70%,
+      transparent
+    ),
+    #1a3fae url("../triplex/wallpaper.webp") center 48% / cover;
+  border-radius: 14px;
+}
+.tx-title:before {
+  display: block;
+  content: "TripleX MDM";
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #9fd9d2;
+  font:
+    700 11px Figtree,
+    sans-serif;
+  margin-bottom: 8px;
+}
+.tx-footer {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 16px var(--tx-gap) 26px;
+  color: var(--tx-muted);
+  line-height: 1.55;
+}
+.tx-footer,
+.tx-footer * {
+  font-size: 12px;
+}
+.tx-footer summary {
+  display: list-item;
+  cursor: pointer;
+  font-weight: 700;
+  color: #2b2a80;
+  margin-bottom: 6px;
+}
+@media (min-width: 1000px) {
+  body:has(.tx-console) .header {
+    left: var(--tx-rail);
+  }
+  .tx-console.fullscreen,
+  body:has(.tx-console) .tx-footer {
+    margin-left: var(--tx-rail);
+  }
+  .tx-console > .tabset > .nav-tabs {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: var(--tx-rail);
+    z-index: 1020;
+    overflow: auto;
+  }
+  .tx-console > .tabset > .nav-tabs .open > .dropdown-menu {
+    position: static;
+    float: none;
+    margin: 4px 0;
+    width: 100%;
+    min-width: 0;
+  }
+  .tx-console > .tabset > .nav-tabs .dropdown-menu a {
+    white-space: normal;
+  }
+}
+/* Sign-in and auxiliary account forms */
+.login {
+  max-width: calc(100% - 32px);
+}
+body:has(.tx-login) {
+  background: linear-gradient(var(--tx-navy) 38vh, var(--tx-bg) 38vh);
+}
+.tx-login {
+  min-height: calc(100vh - 160px);
+  padding: 48px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tx-login .login {
+  width: 940px;
+  max-width: 100%;
+  margin: 0;
+  overflow: hidden;
+  padding-left: min(48%, 480px);
+  position: relative;
+}
+.tx-login .login::before {
+  content: "";
+  position: absolute;
+  inset: 0 49% 0 0;
+  background: #14164a url("../triplex/store.jpg") 47% center / cover;
+}
+.tx-login .panel-body {
+  padding: 36px 44px 48px;
+}
+.tx-logo {
+  width: 180px;
+  display: block;
+  margin: auto;
+}
+.tx-login h1 {
+  font-size: 26px;
+  text-align: center;
+  margin: 10px 0 26px;
+}
+.tx-login .form-control,
+.tx-login button {
+  height: 42px;
+}
+.tx-login .btn {
+  padding: 0 24px;
+}
+.tx-login .btn:disabled {
+  filter: saturate(0.55);
+}
+@media (max-width: 999px) {
+  :root {
+    --tx-gap: 16px;
+  }
+  .tx-console.fullscreen {
+    padding-top: 60px;
+  }
+  .tx-console > .tabset > .nav-tabs {
+    margin: 0 -16px 16px;
+    padding: 10px 12px;
+    flex-flow: row wrap;
+  }
+  .tx-console > .tabset > .nav-tabs::before {
+    display: none;
+  }
+  .tx-console > .tabset > .nav-tabs > li > a {
+    padding: 8px;
+    gap: 6px;
+  }
+  .tx-console > .tabset > .nav-tabs .dropdown-menu {
+    max-height: 55vh;
+    overflow: auto;
+  }
+  .tx-console > .tabset > .nav-tabs .dropdown-menu a {
+    white-space: normal;
+  }
+  .tx-login .login {
+    padding: 0;
+    width: 460px;
+  }
+  .tx-login .login::before {
+    display: none;
+  }
+}
+@media (max-width: 767px) {
+  .tx-login .panel-body {
+    padding: 24px;
+  }
+  .tx-title {
+    padding: 22px 16px;
+  }
+  nav.header .hide-on-small-screen {
+    display: none;
+  }
+  nav.header .navbar-right > li.dropdown {
+    margin: 0;
+    min-width: 0;
+  }
+  nav.header .username-label {
+    display: inline-block;
+    max-width: 30vw;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    vertical-align: middle;
+  }
+  .tx-console > .tabset > .nav-tabs > li > a::before {
+    display: none;
+  }
+  .tx-console > .tabset > .nav-tabs li.dropdown {
+    position: static;
+  }
+  .tx-console > .tabset > .nav-tabs {
+    position: relative;
+  }
+  .tx-console > .tabset > .nav-tabs .dropdown-menu {
+    left: 12px;
+    right: 12px;
+  }
+}
+@media print {
+  .tx-footer,
+  .tx-console > .tabset > .nav-tabs {
+    display: none;
+  }
+  .tx-console.fullscreen {
+    margin: 0 !important;
+    padding: 0;
+  }
+}
+
+/* Hide only Headwind's premium promotion. Keep plugin registration and permissions intact. */
+.tx-console [data-tx-plugin="xtra"] {
+  display: none;
+}
