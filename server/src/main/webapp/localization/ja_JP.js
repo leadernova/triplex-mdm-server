@@ -951,11 +951,11 @@ document.localization ['ja_JP'] = {
     'breadcrumb.config.details': '詳細',
     'breadcrumb.application.versions': 'バージョン',
 
-    'app.name': 'Headwind MDM',
+    'app.name': 'TripleX MDM',
     'app.vendor.name':"h-mdm.com",
     'app.vendor.link':"https://h-mdm.com",
     'app.description': 'is the open source mobile device management system',
-    'app.title': '${appName} Web パネル',
+    'app.title': 'TripleX MDM',
 
     'box.show.my.apps.only': '自分のアプリケーションのみを表示',
     'configuration.app.version.upgrade.message': 'インストール済みバージョン ${installedVersion}、利用可能なバージョン ${latestVersion}',

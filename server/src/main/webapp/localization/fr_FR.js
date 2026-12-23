@@ -951,11 +951,11 @@ document.localization ['fr_FR'] = {
     'breadcrumb.config.details': 'Détails',
     'breadcrumb.application.versions': 'Versions',
 
-    'app.name': 'Headwind MDM',
+    'app.name': 'TripleX MDM',
     'app.vendor.name':"h-mdm.com",
     'app.vendor.link':"https://h-mdm.com",
     'app.description': 'est le système de gestion des appareils mobiles open source',
-    'app.title': 'Serveur ${appName}',
+    'app.title': 'TripleX MDM',
      
 	'box.show.my.apps.only': 'Afficher uniquement mes applications',
     'configuration.app.version.upgrade.message': 'Version installée ${installedVersion}, version disponible ${latestVersion}',

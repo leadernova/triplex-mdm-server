@@ -35,7 +35,7 @@
     </div>
 
     <form class="form-horizontal margin-top-40" ng-if="plugins && pluginSelection">
-        <div class="form-group" ng-repeat="plugin in plugins">
+        <div class="form-group" ng-repeat="plugin in plugins" data-tx-plugin="{{plugin.identifier}}">
             <div class="col-sm-6 text-right">
                 <label for="pl{{plugin.id}}">{{plugin.localizedName}}</label>
             </div>

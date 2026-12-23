@@ -948,11 +948,11 @@ document.localization ['it_IT'] = {
 	'breadcrumb.config.details': 'Dettagli',
 	'breadcrumb.application.versions': 'Versioni',
 
-	'app.name': 'Headwind MDM',
+	'app.name': 'TripleX MDM',
 	'app.vendor.name':"h-mdm.com",
 	'app.vendor.link':"https://h-mdm.com",
 	'app.description': 'è un sistema di gestione dei dispositivi mobili open source',
-	'app.title': 'Pannello Web ${appName}',
+	'app.title': 'TripleX MDM',
 
 	'box.show.my.apps.only': 'Visualizza solo le mie applicazioni',
 	'configuration.app.version.upgrade.message': 'Versione installata ${installedVersion}, versione disponibile ${latestVersion}',

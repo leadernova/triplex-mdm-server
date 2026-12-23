@@ -951,11 +951,11 @@ document.localization ['zh_TW'] = {
     'breadcrumb.config.details' : "細節",
     'breadcrumb.application.versions':"版本",
 		
-    'app.name':"Headwind MDM",
+    'app.name':"TripleX MDM",
     'app.vendor.name':"h-mdm.com",
     'app.vendor.link':"https://h-mdm.com",
     'app.description':"是開源移動設備管理系統",
-    'app.title':"${appName} Web面板",
+    'app.title':"TripleX MDM",
 		
     'box.show.my.apps.only':"僅顯示我的應用程式",
     'configuration.app.version.upgrade.message':"已安裝版本${installedVersion}，可用版本${latestVersion}",
