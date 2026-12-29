@@ -3,7 +3,7 @@ if (! document.localization) document.localization = [];
 document.localization ['hu_HU'] = {
     'login.username': 'Felhasználónév vagy e-mail',
     'login.username.placeholder': 'Adja meg a felhasználónevet vagy e-mail-címet',
-    'login.password': 'Jelszó:',
+    'login.password': 'Jelszó',
     'login.password.placeholder': 'Adja meg a jelszót',
     'login.submit': 'Bejelentkezés',
     'login.password.incorrect': 'Érvénytelen felhasználónév vagy jelszó',
@@ -951,8 +951,8 @@ document.localization ['hu_HU'] = {
     'breadcrumb.application.versions': 'Verziók',
 
     'app.name': 'TripleX MDM',
-    'app.vendor.name':"h-mdm.com",
-    'app.vendor.link':"https://h-mdm.com",
+    'app.vendor.name':"triplex.global",
+    'app.vendor.link':"https://triplex.global",
     'app.description': 'egy nyílt forráskódú mobileszköz-kezelő rendszer',
     'app.title': 'TripleX MDM',
 

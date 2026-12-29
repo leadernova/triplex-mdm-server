@@ -3,7 +3,7 @@ if (! document.localization) document.localization = [];
 document.localization ['tr_TR'] = {
 	'login.username': 'Kullanıcı adı veya e-posta',
 	'login.username.placeholder': 'Kullanıcı adınızı veya e-postanızı girin',
-	'login.password': 'Şifre:',
+	'login.password': 'Şifre',
 	'login.password.placeholder': 'Şifre girin',
 	'login.submit': 'Giriş yap',
 	'login.password.incorrect': 'Geçersiz kullanıcı adı veya şifre',
@@ -951,8 +951,8 @@ document.localization ['tr_TR'] = {
 	'breadcrumb.application.versions': 'Sürümler',
 
 	'app.name': 'TripleX MDM',
-	'app.vendor.name':"h-mdm.com",
-	'app.vendor.link':"https://h-mdm.com",
+	'app.vendor.name':"triplex.global",
+	'app.vendor.link':"https://triplex.global",
 	'app.description': 'açık kaynaklı bir mobil cihaz yönetim sistemidir',
 	'app.title': 'TripleX MDM',
 

@@ -340,12 +340,9 @@ nav.header .username-caret {
 .tx-footer * {
   font-size: 12px;
 }
-.tx-footer summary {
-  display: list-item;
-  cursor: pointer;
-  font-weight: 700;
-  color: #2b2a80;
-  margin-bottom: 6px;
+.tx-footer .tx-notices {
+  color: inherit;
+  text-decoration: underline;
 }
 @media (min-width: 1000px) {
   body:has(.tx-console) .header {
@@ -508,4 +505,39 @@ body:has(.tx-login) {
 /* Hide only Headwind's premium promotion. Keep plugin registration and permissions intact. */
 .tx-console [data-tx-plugin="xtra"] {
   display: none;
+}
+
+/* Selected menu item in the TripleX blue. */
+.dropdown-menu > .active > a,
+.dropdown-menu > .active > a:hover,
+.dropdown-menu > .active > a:focus {
+  background: var(--tx-blue);
+}
+/* Keep each date field and its calendar button on one line. */
+.tx-console [class*="col-"]:has(> .date-picker-button) {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+}
+@media (max-width: 767px) {
+  /* Edge shadows show that a wide table can be swiped. */
+  .tx-console > .tabset > .tab-content {
+    background:
+      linear-gradient(90deg, white 30%, transparent) left / 40px 100% no-repeat local,
+      linear-gradient(270deg, white 30%, transparent) right / 40px 100% no-repeat local,
+      radial-gradient(farthest-side at 0 50%, rgb(20 22 58 / 22%), transparent) left / 14px 100% no-repeat,
+      radial-gradient(farthest-side at 100% 50%, rgb(20 22 58 / 22%), transparent) right / 14px 100% no-repeat,
+      white;
+  }
+  /* Legal text: two lines, tap or focus to read it all. */
+  .tx-footer p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    cursor: pointer;
+  }
+  .tx-footer p:focus {
+    -webkit-line-clamp: unset;
+  }
 }

@@ -3,7 +3,7 @@ if (! document.localization) document.localization = [];
 document.localization ['de_DE'] = {
     'login.username': 'Benutzername oder e-Mail',
     'login.username.placeholder': 'Benutzername oder e-Mail eingeben',
-    'login.password': 'Passwort:',
+    'login.password': 'Passwort',
     'login.password.placeholder': 'Passwort eingeben',
     'login.submit': 'Anmelden',
     'login.password.incorrect': 'Falscher Benutzername oder Passwort',
@@ -952,8 +952,8 @@ document.localization ['de_DE'] = {
     'breadcrumb.application.versions': 'Versionen',
 
     'app.name': 'TripleX MDM',
-    'app.vendor.name':"h-mdm.com",
-    'app.vendor.link':"https://h-mdm.com",
+    'app.vendor.name':"triplex.global",
+    'app.vendor.link':"https://triplex.global",
     'app.description': 'ist das Open-Source-Managementsystem für mobile Geräte',
     'app.title': 'TripleX MDM',
 

@@ -3,7 +3,7 @@ if (! document.localization) document.localization = [];
 document.localization ['ar_AE'] = {
 	"login.username": 'اسم المستخدم أو البريد الإلكترون',
     "login.username.placeholder":'أدخل اسم المستخدم أو البريد الإلكتروني',
-    'login.password': 'كلمة المرور:',
+    'login.password': 'كلمة المرور',
     "login.password.placeholder": 'أدخل كلمة المرور',
     'login.submit': 'تسجيل الدخول',
     'login.password.incorrect': 'اسم المستخدم أو كلمة المرور غير صالحة',
@@ -952,8 +952,8 @@ document.localization ['ar_AE'] = {
     "breadcrumb.application.versions": 'إصدارات',
 
     "app.name": 'TripleX MDM',
-    'app.vendor.name':"h-mdm.com",
-    'app.vendor.link':"https://h-mdm.com",
+    'app.vendor.name':"triplex.global",
+    'app.vendor.link':"https://triplex.global",
     "app.description": 'هو نظام إدارة الأجهزة المحمولة مفتوح المصدر',
     "app.title": 'TripleX MDM',
 

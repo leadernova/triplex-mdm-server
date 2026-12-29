@@ -952,8 +952,8 @@ document.localization ['zh_CN'] = {
     'breadcrumb.application.versions':"版本",
 		
     'app.name':"TripleX MDM",
-    'app.vendor.name':"h-mdm.com",
-    'app.vendor.link':"https://h-mdm.com",
+    'app.vendor.name':"triplex.global",
+    'app.vendor.link':"https://triplex.global",
     'app.description':"开源码流动设备管理系统",
     'app.title':"TripleX MDM",
 		

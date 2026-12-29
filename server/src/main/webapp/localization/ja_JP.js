@@ -3,7 +3,7 @@ if (! document.localization) document.localization = [];
 document.localization ['ja_JP'] = {
     'login.username': 'ユーザー名',
     'login.username.placeholder': 'ユーザー名を入力',
-    'login.password': 'パスワード:',
+    'login.password': 'パスワード',
     'login.password.placeholder': 'パスワードを入力',
     'login.submit': 'ログイン',
     'login.password.incorrect': 'ユーザー名またはパスワードが無効です',
@@ -952,8 +952,8 @@ document.localization ['ja_JP'] = {
     'breadcrumb.application.versions': 'バージョン',
 
     'app.name': 'TripleX MDM',
-    'app.vendor.name':"h-mdm.com",
-    'app.vendor.link':"https://h-mdm.com",
+    'app.vendor.name':"triplex.global",
+    'app.vendor.link':"https://triplex.global",
     'app.description': 'is the open source mobile device management system',
     'app.title': 'TripleX MDM',
 

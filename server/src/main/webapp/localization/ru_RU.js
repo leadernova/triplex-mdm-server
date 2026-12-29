@@ -3,7 +3,7 @@ if ( !document.localization ) document.localization = [];
 document.localization[ 'ru_RU' ] = {
     'login.username': 'Имя пользователя или email',
     'login.username.placeholder': 'Введите имя пользователя или email',
-    'login.password': 'Пароль:',
+    'login.password': 'Пароль',
     'login.password.placeholder': 'Введите пароль',
     'login.submit': 'Войти',
     'login.password.incorrect': 'Неверные имя пользователя или пароль',
@@ -952,8 +952,8 @@ document.localization[ 'ru_RU' ] = {
     'breadcrumb.application.versions': 'Версии',
 
     'app.name': 'TripleX MDM',
-    'app.vendor.name':"h-mdm.com",
-    'app.vendor.link':"https://h-mdm.com",
+    'app.vendor.name':"triplex.global",
+    'app.vendor.link':"https://triplex.global",
     'app.description': '- система управления мобильными устройствами с открытым кодом',
     'app.title': 'TripleX MDM',
 

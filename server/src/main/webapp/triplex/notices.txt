@@ -1,3 +1,7 @@
+TripleX MDM uses a modified web interface based on Headwind MDM (https://h-mdm.com/),
+(c) 2021 Vsevolod A. Mayorov, Apache License 2.0. It also uses AngularJS, Bootstrap,
+Archivo and Figtree.
+
 =========================================================================
 ==  NOTICE file corresponding to the section 4 d of                    ==
 ==  the Apache License, Version 2.0                                    ==
