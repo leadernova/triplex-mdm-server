@@ -1,11 +1,11 @@
-<div class="login-logo" ng-if="rebranding"><img src="rest/public/logo"><span class="logo">{{rebranding.appName}}</span></div>
-
 <!-- Localization completed -->
-<div ng-if="!isIE">
+<div class="tx-login" ng-if="!isIE">
     <div class='panel panel-default login' ng-class='{"panel-danger": errorMessage, "panel-success": successMessage}'>
         <div class='panel-heading' ng-if='errorMessage'>{{errorMessage}}</div>
         <div class='panel-heading' ng-if='successMessage'>{{successMessage}}</div>
-        <div class='panel-body' style="padding: 30px; background: #f6f8fc">
+        <div class='panel-body'>
+            <img class="tx-logo" src="triplex/logo.png" alt="">
+            <h1>TripleX MDM</h1>
             <form name='loginForm' ng-submit='onLogin()' style="margin-bottom: 0px">
                 <div class='form-group'>
                     <label for='username' localized>login.username</label>
@@ -36,8 +36,4 @@
 <div class='content-wrapper width-1000' ng-if="isIE">
     <div localized>ie.browser.notice.1</div>
     <div ng-bind-html="ieBrowserNotice2"></div>
-</div>
-
-<div class="login-footer" ng-if="rebranding">
-    <span>{{rebranding.appName}}</span> <span localized>app.description</span>. (c) {{rebranding.year}} <a href="{{rebranding.vendorLink}}">{{rebranding.vendorName}}</a>
 </div>

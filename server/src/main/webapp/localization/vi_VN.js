@@ -3,7 +3,7 @@ if (! document.localization) document.localization = [];
 document.localization ['vi_VN'] = {
     'login.username': 'Tên đăng nhập hoặc email',
     'login.username.placeholder': 'Nhập tên đăng nhập hoặc email',
-    'login.password': 'Mật khẩu:',
+    'login.password': 'Mật khẩu',
     'login.password.placeholder': 'Nhập mật khẩu',
     'login.submit': 'Đăng nhập',
     'login.password.incorrect': 'Tên đăng nhập hoặc mật khẩu không hợp lệ',
@@ -984,11 +984,11 @@ document.localization ['vi_VN'] = {
     'breadcrumb.config.details': 'Chi tiết',
     'breadcrumb.application.versions': 'Phiên bản',
 
-    'app.name': 'Headwind MDM',
-    'app.vendor.name': "h-mdm.com",
-    'app.vendor.link': "https://h-mdm.com",
+    'app.name': 'TripleX MDM',
+    'app.vendor.name': "triplex.global",
+    'app.vendor.link': "https://triplex.global",
     'app.description': 'là một hệ thống quản lý thiết bị di động mã nguồn mở',
-    'app.title': 'Bảng ${appName} Web',
+    'app.title': 'TripleX MDM',
 
     'box.show.my.apps.only': 'Chỉ hiển thị ứng dụng của tôi',
     'configuration.app.version.upgrade.message': 'Đã cài ${installedVersion}, có phiên bản ${latestVersion}',

@@ -3,7 +3,7 @@ if (! document.localization) document.localization = [];
 document.localization ['it_IT'] = {
 	'login.username': 'Nome utente o e-mail',
 	'login.username.placeholder': 'Inserisci il tuo nome utente o e-mail',
-	'login.password': 'Password:',
+	'login.password': 'Password',
 	'login.password.placeholder': 'Inserisci password',
 	'login.submit': 'Accedi',
 	'login.password.incorrect': 'Nome utente o password non validi',
@@ -948,11 +948,11 @@ document.localization ['it_IT'] = {
 	'breadcrumb.config.details': 'Dettagli',
 	'breadcrumb.application.versions': 'Versioni',
 
-	'app.name': 'Headwind MDM',
-	'app.vendor.name':"h-mdm.com",
-	'app.vendor.link':"https://h-mdm.com",
+	'app.name': 'TripleX MDM',
+	'app.vendor.name':"triplex.global",
+	'app.vendor.link':"https://triplex.global",
 	'app.description': 'è un sistema di gestione dei dispositivi mobili open source',
-	'app.title': 'Pannello Web ${appName}',
+	'app.title': 'TripleX MDM',
 
 	'box.show.my.apps.only': 'Visualizza solo le mie applicazioni',
 	'configuration.app.version.upgrade.message': 'Versione installata ${installedVersion}, versione disponibile ${latestVersion}',
